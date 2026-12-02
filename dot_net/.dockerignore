@@ -1,0 +1,7 @@
+.git
+Dockerfile
+.dockerignore
+bin
+obj
+target
+node_modules
